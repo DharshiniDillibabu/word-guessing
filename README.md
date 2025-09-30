@@ -14,7 +14,7 @@ Limited attempts before game over.
 Reset game functionality to play again.
 
 Simple and intuitive UI (rendered via index.html).
-![Python Logo](https://www.python.org/static/community_logos/python-logo.png)
+![Python Logo](https://github.com/DharshiniDillibabu/word-guessing/blob/main/word%20gussing/d.png)
 
-![Python Logo](https://www.python.org/static/community_logos/python-logo.png)
+![Python Logo](https://github.com/DharshiniDillibabu/word-guessing/blob/main/word%20gussing/dd.png)
 
