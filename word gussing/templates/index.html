@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>🎮 Word Guessing Game</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f7f7f7;
+            text-align: center;
+            padding: 50px;
+        }
+        h1 {
+            color: #333;
+        }
+        .word {
+            font-size: 28px;
+            letter-spacing: 10px;
+            font-weight: bold;
+        }
+        .wrong {
+            color: red;
+            margin: 10px;
+        }
+        input[type="text"] {
+            padding: 8px;
+            font-size: 18px;
+            text-align: center;
+            width: 50px;
+        }
+        button {
+            padding: 10px 20px;
+            margin: 10px;
+            background: #333;
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        button:hover {
+            background: #444;
+        }
+        .result {
+            font-size: 22px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h1>🎮 Word Guessing Game 🎮</h1>
+    <p class="word">{{ guessed_word }}</p>
+    <p>Wrong guesses: <span class="wrong">{{ wrong_guesses }}</span></p>
+    <p>Remaining tries: {{ remaining }}</p>
+
+    {% if not game_over %}
+    <form method="POST">
+        <input type="text" name="guess" maxlength="1" required autofocus value="{{ last_guess }}">
+        <button type="submit">Guess</button>
+    </form>
+    {% endif %}
+
+    {% if result %}
+    <p class="result">{{ result }}</p>
+    <a href="{{ url_for('reset') }}"><button>Restart Game</button></a>
+    {% endif %}
+</body>
+</html>
